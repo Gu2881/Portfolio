@@ -1,0 +1,38 @@
+/* Estilos globais do portfólio */
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    overscroll-behavior: none;
+  }
+
+  main > :first-child {
+    margin-top: 0 !important;
+  }
+
+  main > :last-child {
+    margin-bottom: 0 !important;
+  }
+}
+
+/* Esconde a barra de rolagem */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Rolagem suave até as seções, descontando a altura do header fixo (h-20 = 5rem) */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+/* Atrasos da animação do equalizador (widget de telemetria do hero) */
+.delay-anim-75  { animation-delay: 75ms; }
+.delay-anim-120 { animation-delay: 120ms; }
+.delay-anim-150 { animation-delay: 150ms; }
+.delay-anim-200 { animation-delay: 200ms; }
+.delay-anim-300 { animation-delay: 300ms; }

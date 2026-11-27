@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html class="dark" lang="pt-BR">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <meta name="description" content="Portfólio de Giulia, estudante de Análise e Desenvolvimento de Sistemas com experiência na área administrativa."/>
+    <title>Giulia // Portfólio - Análise e Desenvolvimento de Sistemas</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Sora:wght@600;700;800&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+    <link href="CSS/style.css" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="Javascript/tailwind.config.js"></script>
+  </head>
+  <body class="bg-background font-body-md text-body-md text-on-surface min-h-screen selection:bg-primary selection:text-on-primary">
+    <!-- ===================== HEADER ===================== -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-surface/75 backdrop-blur-xl shadow-[0_1px_12px_rgba(25,15,35,0.85)]">
+      <div class="h-20 max-w-7xl mx-auto px-margin flex items-center justify-between gap-space-md">
+        <div class="flex items-center gap-space-md">
+          <a class="flex items-center gap-space-sm group" href="#inicio">
+            <div class="w-9 h-9 rounded-lg bg-surface-container-high flex items-center justify-center shadow-[0_0_12px_rgba(255,176,203,0.25)] group-hover:shadow-[0_0_20px_rgba(255,176,203,0.5)] transition-all"><span class="material-symbols-outlined text-primary text-[20px]">terminal</span></div>
+            <div class="flex flex-col">
+              <span class="font-label-caps text-label-caps text-primary tracking-wider">GIULIA PORTFÓLIO</span>
+              <span class="font-code-md text-[10px] leading-tight text-on-surface-variant font-label-caps">ANÁLISE E DESENV. DE SISTEMAS</span>
+            </div>
+          </a>
+          <div class="hidden xl:flex items-center gap-space-xs pl-space-md py-1 px-space-sm rounded-full bg-surface-container-high/80">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-tertiary"></span>
+            </span>
+            <span class="font-label-caps text-label-caps text-tertiary uppercase">ABERTA A OPORTUNIDADES</span>
+          </div>
+        </div>
+        <nav class="hidden lg:flex items-center gap-space-xs p-1 rounded-xl bg-surface-container-lowest/60 backdrop-blur-md">
+          <a class="px-space-sm py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-body-sm text-body-sm" href="#inicio">Início</a>
+          <a class="px-space-sm py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-body-sm text-body-sm" href="#sobre">Sobre Mim</a>
+          <a class="px-space-sm py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-body-sm text-body-sm" href="#habilidades">Habilidades</a>
+          <a class="px-space-sm py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-body-sm text-body-sm" href="#projetos">Projetos</a>
+          <a class="px-space-sm py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-body-sm text-body-sm" href="#contato">Contato</a>
+        </nav>
+        <div class="flex items-center gap-space-sm">
+          <div class="hidden sm:flex items-center gap-space-xs">
+            <a aria-label="GitHub" class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">code</span></a>
+            <a aria-label="LinkedIn" class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-tertiary hover:bg-surface-container-high transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">share</span></a>
+          </div>
+          <a class="flex items-center gap-space-xs px-space-md py-2 rounded-lg bg-primary-container text-on-primary-container font-headline-sm text-body-sm shadow-[0_0_18px_rgba(255,70,157,0.4)] hover:shadow-[0_0_26px_rgba(255,70,157,0.7)] hover:bg-primary hover:text-on-primary transition-all duration-300" href="#contato">
+            <span class="material-symbols-outlined text-[18px]">chat_bubble</span>
+            <span class="hidden md:inline">Fale Comigo</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="w-full pt-20 bg-background">
+      <div class="flex flex-col w-full relative overflow-hidden">
+        <!-- Brilhos de fundo -->
+        <div class="absolute top-24 left-1/4 w-[600px] h-[600px] bg-primary-container/10 rounded-full blur-[140px] pointer-events-none -z-10"></div>
+        <div class="absolute top-96 right-10 w-[500px] h-[500px] bg-tertiary/10 rounded-full blur-[120px] pointer-events-none -z-10"></div>
+
+        <!-- ===================== INÍCIO (HERO) ===================== -->
+        <section id="inicio" class="relative w-full max-w-7xl mx-auto px-margin pt-space-lg pb-space-xl">
+          <div class="grid grid-cols-12 gap-gutter items-center">
+            <!-- Coluna esquerda: apresentação -->
+            <div class="col-span-12 lg:col-span-7 flex flex-col gap-space-md z-10">
+              <div class="flex flex-wrap items-center gap-space-sm">
+                <div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded bg-surface-container-high shadow-sm">
+                  <span class="w-2 h-2 rounded-full bg-primary-container animate-pulse shadow-[0_0_8px_#ff469d]"></span>
+                  <span class="font-label-caps text-label-caps text-primary tracking-widest">OLÁ, SEJA BEM-VINDO(A)</span>
+                </div>
+              </div>
+              <div class="flex flex-col gap-space-xs">
+                <h1 class="font-display-hero text-display-hero text-on-surface tracking-tight leading-none">Eu sou a <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-primary-container to-secondary">Giulia</span></h1>
+                <p class="font-headline-sm text-headline-sm text-tertiary-fixed-dim">Estudante de Análise e Desenvolvimento de Sistemas • Experiência na Área Administrativa</p>
+              </div>
+              <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">Tenho 20 anos e busco unir minha experiência profissional aos conhecimentos que venho desenvolvendo na área de tecnologia, com o objetivo de crescer, evoluir e contribuir positivamente nos ambientes em que estiver presente.</p>
+              <div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+                <a class="group flex items-center gap-space-xs px-space-lg py-3 rounded-xl bg-primary-container text-on-primary-container font-headline-sm text-body-md shadow-[0_0_24px_rgba(255,70,157,0.45)] hover:shadow-[0_0_36px_rgba(255,70,157,0.7)] hover:bg-primary transition-all duration-300" href="#sobre">
+                  <span>Conheça Minha História</span>
+                  <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                </a>
+                <a class="flex items-center gap-space-xs px-space-lg py-3 rounded-xl bg-surface-container text-primary font-headline-sm text-body-md shadow-md hover:bg-surface-container-high transition-all" href="#contato">
+                  <span class="material-symbols-outlined text-[18px]">mail</span>
+                  <span>Entrar em Contato</span>
+                </a>
+              </div>
+              <!-- Destaques rápidos -->
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-space-sm pt-space-md">
+                <div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col gap-space-xs shadow-sm">
+                  <span class="font-label-caps text-label-caps text-tertiary">IDADE</span>
+                  <span class="font-headline-md text-headline-md text-on-surface">20 Anos</span>
+                </div>
+                <div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col gap-space-xs shadow-sm">
+                  <span class="font-label-caps text-label-caps text-primary">CURSO</span>
+                  <span class="font-headline-md text-headline-md text-on-surface">ADS</span>
+                </div>
+                <div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col gap-space-xs shadow-sm">
+                  <span class="font-label-caps text-label-caps text-secondary">EXPERIÊNCIA</span>
+                  <span class="font-headline-md text-headline-md text-on-surface">Administrativa</span>
+                </div>
+                <div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col gap-space-xs shadow-sm">
+                  <span class="font-label-caps text-label-caps text-tertiary-fixed">FOCO</span>
+                  <span class="font-headline-md text-headline-md text-on-surface">Tecnologia</span>
+                </div>
+              </div>
+            </div>
+            <!-- Coluna direita: cartão estilo terminal -->
+            <div class="col-span-12 lg:col-span-5 relative flex items-center justify-center">
+              <div class="w-full rounded-2xl bg-surface-container-high/90 backdrop-blur-xl p-space-md shadow-2xl flex flex-col gap-space-md relative overflow-hidden">
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-space-xs">
+                    <span class="w-3 h-3 rounded-full bg-primary-container/80 inline-block shadow-[0_0_6px_#ff469d]"></span>
+                    <span class="w-3 h-3 rounded-full bg-tertiary/80 inline-block shadow-[0_0_6px_#5bd6f1]"></span>
+                    <span class="w-3 h-3 rounded-full bg-secondary-container inline-block"></span>
+                    <span class="font-code-md text-code-md text-on-surface-variant pl-space-xs text-[12px]">giulia@portfolio: ~</span>
+                  </div>
+                </div>
+                <div class="p-space-sm rounded-xl bg-surface-container-lowest/90 font-code-md text-code-md text-[13px] text-on-surface leading-relaxed flex flex-col gap-1 shadow-sm">
+                  <div class="flex items-center justify-between text-on-surface-variant">
+                    <span>// sobre-mim.js</span>
+                    <span class="text-tertiary">JavaScript</span>
+                  </div>
+                  <p><span class="text-primary-container">const</span> giulia = {</p>
+                  <p class="pl-4">idade: <span class="text-tertiary-fixed">20</span>,</p>
+                  <p class="pl-4">curso: <span class="text-secondary">"Análise e Desenvolvimento de Sistemas"</span>,</p>
+                  <p class="pl-4">experiencia: <span class="text-secondary">"Área Administrativa"</span>,</p>
+                  <p class="pl-4">qualidades: [<span class="text-tertiary-fixed">"Organização"</span>, <span class="text-tertiary-fixed">"Comunicação"</span>, <span class="text-tertiary-fixed">"Responsabilidade"</span>],</p>
+                  <p class="pl-4">objetivo: <span class="text-primary">"Crescer, evoluir e contribuir"</span></p>
+                  <p>};</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================== BANNER (animação de fundo) ===================== -->
+        <section id="filosofia" class="w-full relative max-w-7xl mx-auto px-margin py-space-md">
+          <div class="w-full h-44 rounded-2xl bg-surface-container-low overflow-hidden relative shadow-lg flex items-center justify-between px-space-lg">
+            <canvas class="absolute inset-0 w-full h-full pointer-events-auto" id="bannerCanvas"></canvas>
+            <div class="relative z-10 flex flex-col gap-space-xs pointer-events-none">
+              <span class="font-label-caps text-label-caps text-tertiary tracking-widest">APRENDIZADO CONTÍNUO</span>
+              <h3 class="font-headline-md text-headline-md text-on-surface">Curiosa // Sempre em Evolução</h3>
+              <p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">Tenho facilidade para aprender coisas novas, gosto de enfrentar desafios e quero transformar meus aprendizados em experiências e projetos.</p>
+            </div>
+            <div class="relative z-10 hidden sm:flex items-center gap-space-sm bg-surface-container-high/80 px-space-md py-space-sm rounded-xl backdrop-blur-md shadow-md pointer-events-none">
+              <span class="material-symbols-outlined text-primary text-[28px]">trending_up</span>
+              <div class="flex flex-col">
+                <span class="font-code-md text-code-md text-on-surface font-semibold">Dedicação + Curiosidade</span>
+                <span class="font-label-caps text-label-caps text-primary-container">EM CONSTANTE CRESCIMENTO</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================== SOBRE MIM ===================== -->
+        <section id="sobre" class="w-full max-w-7xl mx-auto px-margin py-space-xl">
+          <div class="flex flex-col gap-space-xs mb-space-lg">
+            <div class="flex items-center gap-space-xs text-primary font-label-caps text-label-caps tracking-widest"><span>// 01. SOBRE MIM</span></div>
+            <h2 class="font-headline-lg text-headline-lg text-on-surface">Quem Sou Eu</h2>
+          </div>
+          <div class="grid grid-cols-12 gap-gutter items-start">
+            <!-- Texto de apresentação -->
+            <div class="col-span-12 lg:col-span-7 p-space-lg rounded-2xl bg-surface-container-low shadow-md flex flex-col gap-space-md">
+              <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">Sou uma profissional de 20 anos, com experiência na área administrativa e interesse constante em aprendizado e desenvolvimento profissional.</p>
+              <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">Atualmente, curso <strong class="text-on-surface">Análise e Desenvolvimento de Sistemas</strong>, área pela qual tenho grande interesse e na qual estou construindo meus conhecimentos. Minha experiência em administração contribuiu para desenvolver habilidades como organização, responsabilidade, comunicação e comprometimento.</p>
+              <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">Tenho facilidade para aprender coisas novas, gosto de enfrentar desafios e estou sempre em busca de oportunidades para adquirir novos conhecimentos. Busco unir minha experiência profissional aos conhecimentos que venho desenvolvendo na área de tecnologia, com o objetivo de crescer, evoluir e contribuir positivamente nos ambientes em que estiver presente.</p>
+              <p class="font-body-lg text-body-lg text-on-surface leading-relaxed">Sou dedicada, curiosa e tenho vontade de transformar meus aprendizados em experiências e projetos.</p>
+            </div>
+            <!-- Formação e experiência -->
+            <div id="formacao" class="col-span-12 lg:col-span-5 flex flex-col gap-space-md">
+              <div class="p-space-lg rounded-2xl bg-surface-container-low shadow-md flex items-center gap-space-md">
+                <div class="w-14 h-14 shrink-0 rounded-xl bg-surface-container-high flex items-center justify-center shadow-md"><span class="material-symbols-outlined text-secondary text-[32px]">school</span></div>
+                <div class="flex flex-col">
+                  <span class="font-label-caps text-label-caps text-primary">FORMAÇÃO</span>
+                  <span class="font-headline-sm text-headline-sm text-on-surface">Análise e Desenvolvimento de Sistemas</span>
+                  <span class="font-body-sm text-body-sm text-tertiary">Centro Universitário UDF • Cursando</span>
+                </div>
+              </div>
+              <div class="p-space-lg rounded-2xl bg-surface-container-low shadow-md flex items-center gap-space-md">
+                <div class="w-14 h-14 shrink-0 rounded-xl bg-surface-container-high flex items-center justify-center shadow-md"><span class="material-symbols-outlined text-tertiary text-[32px]">work</span></div>
+                <div class="flex flex-col">
+                  <span class="font-label-caps text-label-caps text-primary">EXPERIÊNCIA</span>
+                  <span class="font-headline-sm text-headline-sm text-on-surface">Área Administrativa</span>
+                  <span class="font-body-sm text-body-sm text-tertiary">Organização, responsabilidade e comunicação</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================== HABILIDADES ===================== -->
+        <section id="habilidades" class="w-full max-w-7xl mx-auto px-margin py-space-xl">
+          <div class="flex flex-col gap-space-xs mb-space-lg">
+            <div class="flex items-center gap-space-xs text-tertiary font-label-caps text-label-caps tracking-widest"><span>// 02. HABILIDADES</span></div>
+            <h2 class="font-headline-lg text-headline-lg text-on-surface">O Que Eu Levo Comigo</h2>
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">Competências desenvolvidas na experiência administrativa e que hoje aplico nos estudos de tecnologia.</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+            <div class="p-space-lg rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all flex flex-col gap-space-md shadow-md">
+              <div class="w-12 h-12 rounded-xl bg-tertiary-container/20 text-tertiary flex items-center justify-center"><span class="material-symbols-outlined text-[28px]">checklist</span></div>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface">Organização</h3>
+              <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Planejamento de tarefas, prioridades bem definidas e atenção aos detalhes no dia a dia.</p>
+            </div>
+            <div class="p-space-lg rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all flex flex-col gap-space-md shadow-md">
+              <div class="w-12 h-12 rounded-xl bg-primary-container/20 text-primary flex items-center justify-center"><span class="material-symbols-outlined text-[28px]">forum</span></div>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface">Comunicação</h3>
+              <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Facilidade para me expressar com clareza e trabalhar bem em equipe.</p>
+            </div>
+            <div class="p-space-lg rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all flex flex-col gap-space-md shadow-md">
+              <div class="w-12 h-12 rounded-xl bg-secondary-container/40 text-secondary flex items-center justify-center"><span class="material-symbols-outlined text-[28px]">verified</span></div>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface">Responsabilidade &amp; Comprometimento</h3>
+              <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Dedicação ao que faço e cuidado em cumprir prazos e entregar com qualidade.</p>
+            </div>
+            <div class="p-space-lg rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all flex flex-col gap-space-md shadow-md">
+              <div class="w-12 h-12 rounded-xl bg-surface-bright text-tertiary-fixed-dim flex items-center justify-center"><span class="material-symbols-outlined text-[28px]">psychology</span></div>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface">Aprendizado Rápido</h3>
+              <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Curiosidade e facilidade para aprender coisas novas e encarar desafios.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================== PROJETOS ===================== -->
+        <section id="projetos" class="w-full max-w-7xl mx-auto px-margin py-space-xl">
+          <div class="flex flex-col gap-space-xs mb-space-lg">
+            <div class="flex items-center gap-space-xs text-secondary font-label-caps text-label-caps tracking-widest"><span>// 03. PROJETOS</span></div>
+            <h2 class="font-headline-lg text-headline-lg text-on-surface">Meus Projetos</h2>
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">Projetos que desenvolvi durante o curso, colocando em prática banco de dados e desenvolvimento web.</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+            <!-- Projeto 1: Banco de dados Fórmula 1 -->
+            <div class="group p-space-md rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all flex flex-col gap-space-md shadow-md">
+              <div class="relative w-full h-52 rounded-xl overflow-hidden bg-white">
+                <img class="w-full h-full object-cover object-left-top group-hover:scale-105 transition-transform duration-500" src="img/projeto-db-formula1.png" alt="Script SQL do banco db_Formula1 com as tabelas paises, equipes e pilotos"/>
+                <div class="absolute top-2 right-2 bg-tertiary-container px-2 py-0.5 rounded font-label-caps text-[10px] text-on-tertiary-container">BANCO DE DADOS</div>
+              </div>
+              <div class="flex flex-col gap-space-xs">
+                <h3 class="font-headline-md text-headline-md text-on-surface group-hover:text-tertiary transition-colors">Banco de Dados Fórmula 1</h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Modelagem e criação de um banco de dados sobre Fórmula 1, com as tabelas de países, equipes e pilotos ligadas por chaves primárias e estrangeiras.</p>
+              </div>
+              <div class="flex flex-wrap gap-1.5 pt-space-xs mt-auto">
+                <span class="px-space-xs py-0.5 rounded bg-surface-container-high text-tertiary font-code-md text-[11px]">SQL</span>
+                <span class="px-space-xs py-0.5 rounded bg-surface-container-high text-tertiary font-code-md text-[11px]">MySQL</span>
+                <span class="px-space-xs py-0.5 rounded bg-surface-container-high text-tertiary font-code-md text-[11px]">Modelagem de Dados</span>
+              </div>
+            </div>
+            <!-- Projeto 2: Site Halloween -->
+            <div class="group p-space-md rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all flex flex-col gap-space-md shadow-md">
+              <div class="relative w-full h-52 rounded-xl overflow-hidden">
+                <img class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" src="img/projeto-site-halloween.png" alt="Página inicial do site com temática de Halloween"/>
+                <div class="absolute top-2 right-2 bg-primary-container px-2 py-0.5 rounded font-label-caps text-[10px] text-on-primary-container">SITE</div>
+              </div>
+              <div class="flex flex-col gap-space-xs">
+                <h3 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors">Site Halloween</h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Site com temática de Halloween, com menu de navegação, carrossel de destaques e cards com indicações de filmes, séries e livros de terror.</p>
+              </div>
+              <div class="flex flex-wrap gap-1.5 pt-space-xs mt-auto">
+                <span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-code-md text-[11px]">HTML</span>
+                <span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-code-md text-[11px]">CSS</span>
+                <span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-code-md text-[11px]">Bootstrap</span>
+              </div>
+            </div>
+            <!-- Projeto 3: Site Folclore Brasileiro -->
+            <div class="group p-space-md rounded-2xl bg-surface-container-low hover:bg-surface-container transition-all flex flex-col gap-space-md shadow-md">
+              <div class="relative w-full h-52 rounded-xl overflow-hidden">
+                <img class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" src="img/projeto-site-folclore.png" alt="Página inicial do site sobre o Folclore Brasileiro com banner do Bumba Meu Boi"/>
+                <div class="absolute top-2 right-2 bg-secondary-container px-2 py-0.5 rounded font-label-caps text-[10px] text-on-secondary-container">SITE</div>
+              </div>
+              <div class="flex flex-col gap-space-xs">
+                <h3 class="font-headline-md text-headline-md text-on-surface group-hover:text-secondary transition-colors">Folclore Brasileiro</h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Site sobre a cultura popular do Brasil, com seções sobre figuras folclóricas, festivais como o Bumba Meu Boi, mapa e contato.</p>
+              </div>
+              <div class="flex flex-wrap gap-1.5 pt-space-xs mt-auto">
+                <span class="px-space-xs py-0.5 rounded bg-surface-container-high text-secondary font-code-md text-[11px]">HTML</span>
+                <span class="px-space-xs py-0.5 rounded bg-surface-container-high text-secondary font-code-md text-[11px]">CSS</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================== CONTATO ===================== -->
+        <section id="contato" class="w-full max-w-7xl mx-auto px-margin py-space-lg mb-space-lg">
+          <div class="w-full rounded-2xl bg-gradient-to-r from-surface-container-high via-surface-container to-surface-container-high p-space-xl flex flex-col md:flex-row items-center justify-between gap-space-lg shadow-xl relative overflow-hidden">
+            <div class="flex flex-col gap-space-xs max-w-xl z-10">
+              <span class="font-label-caps text-label-caps text-primary tracking-widest">EM BUSCA DE OPORTUNIDADES</span>
+              <h3 class="font-headline-lg text-headline-lg text-on-surface">Vamos conversar?</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">Estou aberta a oportunidades para aprender, crescer e contribuir com a sua equipe.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-space-sm z-10">
+              <a class="flex items-center gap-space-xs px-space-lg py-3.5 rounded-xl bg-primary-container text-on-primary-container font-headline-sm text-body-md shadow-[0_0_20px_rgba(255,70,157,0.4)] hover:shadow-[0_0_30px_rgba(255,70,157,0.7)] hover:bg-primary transition-all" href="#">
+                <span class="material-symbols-outlined text-[20px]">send</span>
+                <span>Enviar E-mail</span>
+              </a>
+              <a class="flex items-center gap-space-xs px-space-lg py-3.5 rounded-xl bg-surface-container-lowest text-tertiary font-headline-sm text-body-md hover:bg-surface-container-high transition-colors" href="#">
+                <span>LinkedIn</span>
+                <span class="material-symbols-outlined text-[20px]">open_in_new</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="w-full bg-surface-container-lowest mt-space-xl">
+      <div class="max-w-7xl mx-auto px-margin py-space-xl flex flex-col sm:flex-row items-center justify-between gap-space-sm">
+        <div class="flex items-center gap-space-sm">
+          <span class="font-label-caps text-label-caps text-primary tracking-widest uppercase">GIULIA</span>
+          <span class="text-outline-variant font-code-md">::</span>
+          <span class="font-code-md text-code-md text-tertiary">Análise e Desenvolvimento de Sistemas</span>
+        </div>
+        <p class="font-body-sm text-body-sm text-outline">© 2026 Giulia. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <!-- ===================== SCRIPTS ===================== -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="Javascript/banner-canvas.js"></script>
+  </body>
+</html>
